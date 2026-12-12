@@ -2,7 +2,7 @@
 
 Return a success value or a typed error without throwing.
 
-**Version:** 0.1.1. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
+**Version:** 0.1.2. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
 
 Docs: https://nuvyntralabs.github.io/packages/nuvyntralabs-net-result/
 
@@ -41,6 +41,6 @@ dotnet test NuvyntraLabs.NET.Result.sln
 
 Prefer first: [ErrorOr](https://github.com/amantinband/error-or) when the host wants a larger result library.
 
-Target frameworks: `net8.0`, `net9.0`, and `net10.0`. No package dependencies. Nullable, trim, and Native AOT compatible.
+Target frameworks: `net8.0`, `net9.0`, `net10.0`, and `net11.0`. No package dependencies. Nullable, trim, and Native AOT compatible.
 
 Author: Niladri Prasad Padhy. License: MIT.
